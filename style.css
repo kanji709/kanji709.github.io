@@ -975,7 +975,7 @@ nav.article-nav {
     .bloglist__item {
         margin-left: 20px;
         display: grid;
-        grid-template-columns: auto 0.5fr;
+        grid-template-columns: 1fr 0.5fr;
     }
 
     .bloglist__item-area.timeline-border-left{
